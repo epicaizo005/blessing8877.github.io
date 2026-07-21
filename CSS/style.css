@@ -1,0 +1,291 @@
+.maga{
+    height: 60px;
+}
+.aboy li a{
+    color: white;
+}
+.jaz{
+    background-color: white;
+    padding: 2px 20px;
+    border-radius: 100px;
+    padding-right: 2px!important;
+}
+.jaz input{
+    border: 1px solid white;
+    outline-color: green!important;
+}
+.jaz button{
+    border-radius: 25px;
+    background-color: green;
+    color: white;
+    border: 1px solid green;
+}
+.jaz button:hover{
+    border-radius: 25px;
+    background-color: white;
+    color: green;
+    border: 1px solid green;
+}
+.amadi{
+  background-color: green!important;  
+}
+.k{
+    color: black!important;
+}
+.amuche img{
+    height: 500px;
+}
+.amuche a{
+    border: 1px solid green;
+    background-color: green;
+    color: white;
+    border-radius: 25px;
+}
+.amuche a:hover{
+    border: 1px solid green;
+    background-color: white;
+    color: green;
+    border-radius: 25px;
+}
+span{
+    width: 100%;
+    font-size: 25px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bolder;
+    padding: 20px 0;
+    float: left;
+    color: green;
+    text-align: center;
+}
+.agozie ul li{
+    padding: 3px 0;
+}
+.agozie a{
+    padding: 8px 25px;
+    border: 1px solid green;
+    border-radius: 25px;
+    margin-top: 20px;
+    color: green;
+}
+.agozie a:hover{
+    padding: 8px 25px;
+    border: 1px solid green;
+    border-radius: 25px;
+    margin-top: 20px;
+    color: white;
+    background-color: green;
+}
+.aba{
+    margin-top: 80px;
+}
+/*
+about us ends
+==========================================================
+Services begin
+*/
+.emeka{
+    width: 100%;
+    background-color: white;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 3px 3px 2px gainsboro;
+}
+.emeka:hover{
+    width: 100%;
+    background-color: green;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 3px 3px 2px gainsboro;
+    color: white;
+    cursor: alias;
+}
+.okeke .emeka img{
+    width: 40px;
+    height: 40px;
+    border-radius: 50px;
+}
+.okeke .emeka h4 a{
+    text-decoration: none;
+    color: green;
+}
+.okeke .emeka:hover a{
+color: white;
+}
+/*
+services section begins
+==========================================================
+Product section begins
+*/
+.go{
+    width: 100%;
+   background-color: whitesmoke;
+}
+
+.go a{
+    border: 1px solid green;
+    background-color: green;
+    border-radius: 25px;
+    color: white;
+    padding: 7px 25px;
+}
+.go a:hover{
+   border: 1px solid green;
+    background-color: white;
+    border-radius: 25px;
+    color: green;
+    padding: 7px 25px; 
+}
+.go img{
+    height: 200px;
+    clip-path: polygon(50% 0%, 100% 0%, 99% 73%, 50% 100%, 0% 73%, 0% 0%);
+}
+.go h5{
+    color: green;
+}
+.go:hover{
+    background-color: green;
+    color: white;
+}
+.go:hover h5{
+    color: white;
+
+}
+.go:hover a{
+    border: 1px solid white;
+}
+/*
+product end
+==========================================================
+Portfolio begins
+*/
+.akuko{
+    width: 100%;
+    height: 200px;
+    background-image: url(../image/city\ 22.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 0;
+    position: relative;
+}
+
+
+.fubara{
+    width: 100%;
+    height: 60px;
+    background-color: green;
+    position: absolute;
+    bottom: 0;
+    opacity: 0.8;
+    display: none;
+}
+.fubara p{
+    width: 60%;
+    float: left;
+    padding-left: 10px;
+    color: white;
+    margin-top: 10px;
+}
+.fubara a{
+    float: right;
+    margin-right: 10px;
+    border: 1px solid white;
+    margin-top: 10px;
+    padding: 2px 10px;
+    border-radius: 5px;
+    text-decoration: none;
+    color: white;
+}
+.akuko:hover .fubara{
+    display: block;
+}
+@keyframes expand {
+    from{background-size: 400px;}
+    to{background-size: 500px;}
+}
+
+.akuko:hover{
+    width: 100%;
+    height: 200px;
+    background-image: url(../image/city\ 22.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 0;
+    position: relative;
+    animation: expand 1s linear forwards;
+}
+
+/*
+section portfolio ends
+=================================================
+blog begins
+*/
+.blogs{
+    width: 100%;
+}
+.blogs img{
+    height: 250px;
+}
+/*
+section blogs ends
+===============================================
+contact us begins
+*/
+.maps .mapping{
+    width: 100%;
+    height: auto;
+    padding: 20px;
+    border-top: 3px solid green;
+    border-bottom: 3px solid green;
+    box-shadow: 0 3px 3px 2px gainsboro;
+}
+.mapping h4{
+    color: green;
+}
+.nnenna{
+    height: 300px;
+}
+.josh{
+    width: 100%;
+    padding: 20px;
+    box-shadow: 0 3px 3px 2px gainsboro;
+    border-bottom: 3px solid green;
+    border-top: 3px solid green;
+}
+.but{
+    text-align: center;
+}
+.but button{
+    margin-top: 10px;
+}
+.footer ul{
+    list-style: none;
+    padding-left: 0;
+}
+.footer ul li{
+    padding: 3px 0;
+}
+.footer ul li a{
+    text-decoration: none;
+    color: inherit;
+}
+
+.footer ul li a:hover{
+    text-decoration: underline;
+    color: green;
+}
+.footer h6{
+    color: green;
+}
+.cat{
+    background-color: green;
+}
+.footer ul li a i{
+    font-size: 12px;
+    color: green;
+}
+.bread{
+    padding-top: 110px;
+    --bs-breadcrumb-divider: url(&#34;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='8'%3E%3Cpath d='M2.5 0L1 1.5 3.5 4 1 6.5 2.5 8l4-4-4-4z' fill='%236c757d'/%3E%3C/svg%3E&#34;);
+}
